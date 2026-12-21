@@ -1,0 +1,33 @@
+title: Chuang Wang's Homepage
+page-top-title: Chuang Wang
+top-section-bg-text: Robotics & Embodied AI
+backgrounds:
+  - static/assets/background/background_0.jpeg
+  - static/assets/background/background_1.jpeg
+background-interval-ms: 7000
+background-overlay: 0.52
+copyright-text: '&copy; Chuang Wang 2026. All Rights Reserved.'
+github-link:
+  text: Email
+  href: mailto:wangchuang_wofl@163.com
+license-link:
+  text: Template License
+  href: https://github.com/senli1073/senli1073.github.io/blob/main/LICENSE
+sections:
+  - id: home
+    nav: HOME
+    title: Chuang Wang&ensp;|&ensp;王闯
+    href: '#page-top' # Default to '#<id>' if not specified
+  - id: research
+    nav: RESEARCH
+    title: RESEARCH
+    icon: bi-robot
+  # 后续补充论文后，取消下面两段的注释即可：
+  # - id: publications
+  #   nav: PUBLICATIONS
+  #   title: PUBLICATIONS
+  #   icon: bi-file-text-fill
+  # - id: patents
+  #   nav: PATENTS
+  #   title: PATENTS
+  #   icon: bi-lightbulb-fill
